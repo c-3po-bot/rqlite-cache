@@ -1,0 +1,23 @@
+{
+  "name": "rqlite-cache",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/c-3po-bot/rqlite-cache.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/c-3po-bot/rqlite-cache/issues"
+  },
+  "homepage": "https://github.com/c-3po-bot/rqlite-cache#readme",
+  "dependencies": {
+    "@babel/runtime": "^7.29.2",
+    "rqlite-js": "^2.5.7"
+  }
+}
