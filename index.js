@@ -1,8 +1,8 @@
-'use strict'
+bot-cache'use strict'
 const { DataApiClient } = require('rqlite-js')
 const log = require('./logger')
 
-const CACHE_HOSTS = ['http://swgoh-cache-0.swgoh-cache-internal.datastore.svc.cluster.local:4001', 'http://swgoh-cache-1.swgoh-cache-internal.datastore.svc.cluster.local:4001', 'http://swgoh-cache-2.swgoh-cache-internal.datastore.svc.cluster.local:4001']
+const CACHE_HOSTS = ['http://bot-cache-0.bot-cache-internal.datastore.svc.cluster.local:4001', 'http://bot-cache-1.bot-cache-internal.datastore.svc.cluster.local:4001', 'http://bot-cache-2.bot-cache-internal.datastore.svc.cluster.local:4001']
 
 module.exports = class RqliteCache {
   constructor({ rqliteHost, tableName, createTable, jsonOnly }){

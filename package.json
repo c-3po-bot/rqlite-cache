@@ -1,5 +1,5 @@
 {
-  "name": "swgoh-cache",
+  "name": "rqlite-cache",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -8,14 +8,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/c-3po-bot/swgoh-cache.git"
+    "url": "git+https://github.com/c-3po-bot/rqlite-cache.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/c-3po-bot/swgoh-cache/issues"
+    "url": "https://github.com/c-3po-bot/rqlite-cache/issues"
   },
-  "homepage": "https://github.com/c-3po-bot/swgoh-cache#readme",
+  "homepage": "https://github.com/c-3po-bot/rqlite-cache#readme",
   "dependencies": {
     "@babel/runtime": "^7.29.2",
     "rqlite-js": "^2.5.7"
