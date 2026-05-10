@@ -5,7 +5,7 @@ const CACHE_HOSTS = ['http://bot-cache-0.bot-cache-internal.datastore.svc.cluste
 
 module.exports = class RqliteCache {
   constructor({ rqliteHost, tableName, createTable, jsonOnly }){
-    this._table_name = tableName
+    this._table_name = tableName?.replace(/-/g, "-")
     this._rqlite_host = rqliteHost || CACHE_HOSTS
     this._json_only = jsonOnly
     this._client_ready = false
