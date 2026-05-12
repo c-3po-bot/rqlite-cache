@@ -71,13 +71,13 @@ module.exports = class RqliteCache {
     try{
       if(!key || !this._client_ready || !this._table_name) return
 
-      let sql = `DELETE FROM "${this._table_name}" WHERE id=${key?.toString()}`
+      let sql = `DELETE FROM "${this._table_name}" WHERE id="${key?.toString()}"`
       let res = await this._dataApiClient.execute(sql)
       if(res?.hasError()){
         log.error(res?.getFirstError(), this._table_name)
         return
       }
-      return res?.get(0)?.getRowsAffected()
+      if(res?.get(0)?.getRowsAffected() >= 0) return true
     }catch(e){
       log.error(e, this._table_name)
     }
