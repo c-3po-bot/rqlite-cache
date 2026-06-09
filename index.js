@@ -1,3 +1,4 @@
+'use strict'
 const { DataApiClient } = require('rqlite-js')
 const log = require('./logger')
 
